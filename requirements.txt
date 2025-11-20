@@ -1,0 +1,12 @@
+# Requirements for PyTorch from Scratch project
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+
+# Numerical computing (for later phases)
+numpy>=1.24.0
+
+# Optional: For visualization in future
+# matplotlib>=3.7.0
+# graphviz>=0.20.0
